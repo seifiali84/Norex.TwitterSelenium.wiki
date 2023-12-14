@@ -1,1 +1,4 @@
-here we put the diagrams of this project.
+# UML Diagrams
+
+A: B --> C
+B: A --> C

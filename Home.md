@@ -1,3 +1,1 @@
-Welcome to the Norex.TwitterSelenium wiki!
-
-comming soon ...
+Home Page

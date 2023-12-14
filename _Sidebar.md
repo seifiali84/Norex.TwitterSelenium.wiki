@@ -4,6 +4,6 @@
 - [Getting Started](https://github.com/seifiali84/Norex.TwitterSelenium/wiki/Getting-Started)
 - [TwitterBot](https://github.com/seifiali84/Norex.TwitterSelenium/wiki/TwitterBot)
 
-# help us to improve Norex.Twitter
+# help us to improve Norex.TwitterSelenium
 - [Developers Home](https://github.com/seifiali84/Norex.TwitterSelenium/wiki/Developers-Home)
 - [Project Diagrams](https://github.com/seifiali84/Norex.TwitterSelenium/wiki/Project-Diagrams)
